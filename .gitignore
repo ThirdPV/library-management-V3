@@ -1,0 +1,18 @@
+# Laravel
+/vendor
+/.env
+/public/storage
+/storage/*.key
+
+# Node
+node_modules
+npm-debug.log
+yarn-error.log
+
+# React build
+/frontend/build
+
+# IDE and OS files
+.vscode
+.idea
+.DS_Store

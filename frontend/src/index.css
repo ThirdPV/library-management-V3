@@ -1,0 +1,14 @@
+/* @import "bootstrap/dist/css/bootstrap.min.css"; */
+/* @import "bootswatch/dist/lux/bootstrap.min.css"; */
+/* @import "bootswatch/dist/flatly/bootstrap.min.css"; */
+@import "bootswatch/dist/flatly/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+@apply bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100 transition-colors duration-300;
+} */
